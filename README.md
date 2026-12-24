@@ -1,1 +1,1 @@
-Hi, this is my first time using the github. im still learning to use the website and i hope i can use this to save and share my knowledge and projects.
+This is my Lab Assignment 1 project. I will share the question with the code i made. feel free to use and learn from it.
